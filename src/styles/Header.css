@@ -1,0 +1,37 @@
+.header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fffcef;
+  padding: 15px 30px;
+  border-bottom: 2px solid #fffcef;
+  
+}
+
+.buscador{
+  display: flex;
+  column-gap: 30px;
+  align-items: center;
+}
+
+.filtros{
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  font-size: 14px;
+  color: #7a4b2f;
+  font-weight: 500;
+}
+
+.barraBuscadora{
+  padding: 5px 10px;
+  border: 1px solid #8b5e3c;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  height: 30px;
+}
+
+
+.logo{
+  width: 60px;
+}

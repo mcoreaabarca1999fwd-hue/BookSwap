@@ -1,0 +1,21 @@
+.cont-general{
+    display: grid;
+    grid-template-columns: 100px 1fr; 
+    grid-template-rows: auto 1fr auto; 
+    grid-template-areas: 
+    "sidebar header"
+    "sidebar main"
+    "sidebar footer";
+    height: 100vh;
+    background-color: #fffcef; 
+    font-family: 'Poppins', sans-serif
+}
+
+.footerMain{
+    grid-area: footer;
+    background-color: #8b5e3c;
+    color: #fffcef;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

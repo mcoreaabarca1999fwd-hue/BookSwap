@@ -1,0 +1,103 @@
+ * {
+    font-family: "League Spartan", sans-serif;
+    font-optical-sizing: auto;
+    font-weight:800;
+    font-style: normal;
+}
+
+ .contenedorLogin {
+    display: flex;
+height: 100vh;
+    font-family: 'League Sapartan', 'Arial', sans-serif;
+}
+
+ .columnaD {
+    display: grid;
+    max-height: 70%;
+
+}
+
+ .columnaI {
+    flex: 1;
+    background-color: #FFFCEF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+input {
+    width: 40vw;
+    display: flex !important;
+    padding: 10px;
+}
+
+    padding: 40px;
+
+    h1 {
+    cursor: context-menu;
+    font-style: oblique;
+    font-size: 60px;
+}
+}
+
+
+ .bienvenidapag {
+    color: #7b4a2e;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+ .loginInput {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 2px solid #caa57b;
+    border-radius: 25px;
+    outline: none;
+    text-align: center;
+    color: #7b4a2e
+
+}
+
+ .loginInput::placeholder {
+    color: #dfb4a3;
+}
+
+ .loginInput:hover{
+    border-color: #875839;
+}
+
+ .ingresar {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    background-color: #7b4a2e;
+    color: #dfb4a3;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+ .ingresar:hover {
+    background-color: #5c3620;
+    color: #cd9884;
+}
+
+ .notMemberp {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #5c3620;
+    cursor: context-menu;
+}
+
+ .notMember {
+    color: #7b4a2e;
+    font-weight: bold;
+    text-decoration: none
+}
+
+ .notMember:hover {
+    text-decoration: underline;
+}

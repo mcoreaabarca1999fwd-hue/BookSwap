@@ -1,0 +1,30 @@
+.contenedorLibro{
+   background-color: #fff;
+   border-radius: 12px;
+   padding: 10px;
+   text-align: center;
+   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+   transition: transform 0.2s;
+
+ p{
+   margin: 0;
+   font-size: 6px;
+   color: #333;
+   font-family: Arial, Helvetica, sans-serif;
+ }
+
+ img{
+   width: 50%;
+ }
+}
+
+
+.contenedorLibro:hover {
+  transform: translateY(-5px);
+}
+
+.tituloLibro{
+   font-size: 16px;
+   margin: 10px 0 5px;
+   color: #8b5e3c;
+}

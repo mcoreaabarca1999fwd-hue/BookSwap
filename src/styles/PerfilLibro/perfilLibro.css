@@ -1,0 +1,14 @@
+.contenedorPerfilLibro{
+    display: flex;
+    flex-direction: row;
+}
+
+.imgLibro{
+    width: 250px;   /* ancho fijo para la imagen */
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  flex-shrink: 0; /* evita que la */
+}
+
