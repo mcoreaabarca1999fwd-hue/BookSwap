@@ -4,6 +4,7 @@ import Header from '../components/Home/Header'
 import MainLibro from '../components/PerfilLibro/MainLibro'
 import '../styles/PerfilLibro/PerfilLibro.css'
 
+
 function PerfilLibro() {
   const [infoLibro, setInfoLibro] = useState(JSON.parse(localStorage.getItem('libro')) || [])
   return (
@@ -14,10 +15,12 @@ function PerfilLibro() {
         <nav>
           <SideBar />
         </nav>
-      </div>
+    </div>
       <div className='mainLibro'>
         <div className='imgLibro'>
-          <img src={infoLibro.img} alt="" srcset="" />
+          <img src={infoLibro.img} alt="" srcset="" width={200}/>
+        </div>
+        <div className='infoPerfilLibro'>
         <MainLibro
           key={infoLibro.id}
           titulo={infoLibro.tituloLibro}
@@ -26,8 +29,8 @@ function PerfilLibro() {
           descripcion={infoLibro.descripcionLarga}
           fecha={infoLibro.fechaLanzamiento}
           genero={infoLibro.genero}
-        />
-        </div>
+          
+        /></div>
       </div>
     </div>
     </>

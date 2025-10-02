@@ -1,52 +1,19 @@
-
 .contenedorMV{
-display: grid;
-    grid-template-columns: 100px 1fr; 
-    grid-template-rows: auto 1fr auto; 
-    grid-template-areas: 
-    "sidebar header"
-    "sidebar main"
-    "sidebar footer";
+    display: grid;
+    grid-template-columns: 1fr 3fr;
     height: 100vh;
-    background-color: #fffcef; 
-    font-family: 'Poppins', sans-serif
 }
 
-
-.sidebar{
-    grid-area: sidebar;
-    background-color: #8b5e3c; 
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 1rem;
-    color: #fffcef;
+.sidebarMV{
+    max-width: 300px;
 }
 
-.header{
-    grid-area: header;
-    background-color: #fffcef;
-    border-bottom: 2px solid #d9bfa9;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    padding: 1rem 2rem;
-}
-
-.main{
-    grid-area: main;
-    background-color: #fffcef;
-    padding: 2rem;
-    overflow-y: auto;
+.textoMV{
+    padding: 20px;
     text-align: center;
-    color: #743014;
-}
-
-.footer{
-    grid-area: footer;
-    background-color: #8b5e3c;
-    color: #fffcef;
+    position: relative;
+    left: -160px;
+    margin: 0 auto;
     display: flex;
-    justify-content: center;
     align-items: center;
 }

@@ -14,7 +14,6 @@ function PerfilUsuario() {
         <SideBarUsuario img={localStorage.getItem("img")}  nombre={infoPerfil.nombreUsuario + ' ' + infoPerfil.apellidoUsuario} correo={infoPerfil.correoUsuario} puntuacion={infoPerfil.puntuacion} />
       </nav>
       <main className='mainUs'>
-        <MainUsuario />
       </main>
     </div>
   )

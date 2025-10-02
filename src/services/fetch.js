@@ -7,6 +7,7 @@ async function postData(endpoint,obj) {
         body: JSON.stringify(obj)
     })
     const respuesta = await peticion.json()
+    return respuesta
     console.log(respuesta);
 }
 

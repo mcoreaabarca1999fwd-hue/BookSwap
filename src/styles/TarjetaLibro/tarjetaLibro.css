@@ -1,30 +1,64 @@
 .contenedorLibro{
-   background-color: #fff;
-   border-radius: 12px;
-   padding: 10px;
-   text-align: center;
-   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-   transition: transform 0.2s;
-
- p{
-   margin: 0;
-   font-size: 6px;
-   color: #333;
-   font-family: Arial, Helvetica, sans-serif;
- }
-
- img{
-   width: 50%;
- }
+    background-color: #f2e5dc;
+    border-radius: 20px;
+    max-width: 320px; 
+    max-height: 270px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: auto;
 }
 
-
-.contenedorLibro:hover {
-  transform: translateY(-5px);
+.tituloLibroPeque{
+    color: #743014;
+    text-align: center;
+    font-size: 20px;
 }
 
-.tituloLibro{
-   font-size: 16px;
-   margin: 10px 0 5px;
-   color: #8b5e3c;
+.descripcionCorta{
+    font-family: 'georgia', serif;
+    font-size: 10px;
+    line-height: 13px;
+    color: #743014;
+    text-align: center;
+    padding: 0 10px;
+    text-align: justify;
+}
+.autorLibroPeque{
+    color: #743014;
+    font-family: 'georgia', serif;
+    font-size: 12px;
+}
+
+.fechaLibroPeque{
+    color: #875839;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 10px;
+}
+
+.generoLibroPeque{
+    color: #978a80;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 10px;
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f2e5dc;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #875839;
+  border-radius: 20px;
+  border: 3px solid #f2e5dc;
+}
+
+.fotoLibro{
+    border-radius: 20px;
+    margin-top: 10px;
+    max-width: 30%;
+    max-height: 30%;
 }

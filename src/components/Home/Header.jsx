@@ -1,17 +1,17 @@
 import '../../styles/Header.css'
-
+import { useNavigate } from 'react-router-dom';
 import React from 'react'
 
 function Header() {
+  const navigate = useNavigate()
   return (
-    <div className='header'>
-      <div className='filtros'>
-               <h2>Locación</h2>
-            </div>
+    <div className='header-pag'>
+      <div className='filtros-pag'>
             <div className='buscador'>
-                <img className='logo' src="../src/img/logoCircular.png" alt="" />
-                <input className='barraBuscadora' type="text"  placeholder='Busca un libro' />
             </div>
+                <img className='logo' src="../src/img/logoCircular.png" alt="" />
+            </div>
+               <button className='BtnMV' onClick={() => navigate('/MisionYvision')}>Misión y Visión</button>
     </div>
   )
 }

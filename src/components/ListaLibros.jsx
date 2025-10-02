@@ -5,7 +5,7 @@ import '../styles/TarjetaLibro/listaLibros.css'
 const ListaLibros = ({libros}) => {
   const navigate = useNavigate()
   return (
-    <div className="lista">
+    <div className="lista-libros-home">
         {libros.map((libro)=>{
             return(
                 <TarjetaLibro

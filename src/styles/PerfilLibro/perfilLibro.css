@@ -1,14 +1,40 @@
 .contenedorPerfilLibro{
+    display: grid;
+    grid-template-columns: 350px 1fr;
+}
+
+.mainLibro{
     display: flex;
     flex-direction: row;
+    align-items: center;
+    gap: 50px;
+    img{
+        width: 400px;
+        
+    }
 }
 
-.imgLibro{
-    width: 250px;   /* ancho fijo para la imagen */
-  height: auto;
-  border-radius: 12px;
-  object-fit: cover;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
-  flex-shrink: 0; /* evita que la */
+.infoPerfilLibro{
+    text-align: justify;
+    width: 30%;
+    margin: 20px;
 }
 
+
+.mainLibro {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  margin-left: 20px;
+}
+
+.imgLibro img {
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.infoPerfilLibro {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}

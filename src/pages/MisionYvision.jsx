@@ -3,7 +3,7 @@ import MisionVision from '../components/MisionYvision/MisionVision'
 import '../styles/MisionYvision/MisionVision.css'
 import SideBar from '../components/Home/SideBar'
 import Header from '../components/Home/Header'
-import Footer from '../components/Home/Footer'
+
 
 
 
@@ -11,19 +11,15 @@ import Footer from '../components/Home/Footer'
 function MisionYvision() {
   return (
     <div>
-        <div className='contenedorMV'>
-        <div className='sidebar'>
-            <SideBar/>
-        </div>
-        <div className='header'>
+           <div className='headerMV'>
             <Header/>
-        </div>
-        <div className='main'>
+           </div>
+        <div className='contenedorMV'>
+           
+            <SideBar className='sidebarMV'/>
+         <div className='textoMV'>
             <MisionVision/>
-        </div>
-        <div className='footer'>
-            <Footer/>
-        </div>
+         </div>
         </div>
     </div>
   )

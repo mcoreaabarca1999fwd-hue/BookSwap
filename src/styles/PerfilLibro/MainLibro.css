@@ -1,69 +1,33 @@
-.libro{
-  display: flex;
-  align-items: flex-start;
-  background-color: #fdf6ec;
-  border-radius: 12px;
-  padding: 20px;
-  gap: 20px;
-  max-width: 900px; /* un poquito más ancho */
-  margin: 20px auto;
-  font-family: "Georgia", serif;
-  color: #4a1d0f;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+.descripcionLarga{
+    font-family: 'georgia', serif;
+    font-size: smaller;
+    line-height: 20px;
+    color: #743014;
 }
 
-.libroImg{
-  width: 220px;
-  height: auto;
-  border-radius: 12px;
-  object-fit: cover;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+.fechaLanzamiento{
+    color: #875839;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: small;
 }
 
-.infoLibro {
-  display: flex;
-  flex-direction: column;
-  text-align: left;
+.tituloLibro{
+    color: #743014;
+    text-align: center;
+    font-size: 45px;
 }
 
-.tituloLibro {
- font-size: 26px; /* un poco más grande */
-  font-weight: bold;
-  color: #7a3e1c;
-  margin-bottom: 10px;
+.autor{
+    color: #743014;
+    font-family: 'georgia', serif;
 }
 
-.descripcionLarga {
-  font-size: 14px;
-  line-height: 1.6;
-  margin-bottom: 15px;
-  color: #4a1d0f;
+.genero{
+    color: #978a80;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-.fechaLanzamiento {
-  font-size: 13px;
-  font-weight: bold;
-  color: #6d5a48; /* tono más sutil */
-  margin-bottom: 10px;
-  font-style: italic; /
-}
-
-.autor {
-  font-size: 16px;
-  font-weight: bold;
-  margin-bottom: 5px;
-}
-
-.genero {
-  font-size: 14px;
-  color: #6d4316; /* azul para resaltar */
-  text-decoration: underline;
-  cursor: pointer;
-  margin-bottom: 12px;
-}
-
-.usuario {
-  font-size: 15px;
-  font-weight: bold;
-  color: #7a3e1c;
+.nombreUsuarioLi{
+    color: #743014;
+    font-family: 'georgia', serif;
 }

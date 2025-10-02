@@ -1,21 +1,17 @@
-.cont-general{
+.cont-general-home{
     display: grid;
-    grid-template-columns: 100px 1fr; 
-    grid-template-rows: auto 1fr auto; 
-    grid-template-areas: 
-    "sidebar header"
-    "sidebar main"
-    "sidebar footer";
-    height: 100vh;
-    background-color: #fffcef; 
-    font-family: 'Poppins', sans-serif
+    grid-template-columns: 360px 1fr;
 }
-
-.footerMain{
-    grid-area: footer;
-    background-color: #8b5e3c;
-    color: #fffcef;
+.mainContent{
+    position: relative;
+    left: -260px;
+    margin: 0 auto;
     display: flex;
     justify-content: center;
-    align-items: center;
+}
+.footerMain{
+    display: flex;
+    margin: 0 auto;
+    position: relative;
+    left: 0px;
 }

@@ -13,16 +13,108 @@
     },
     {
       "id": "15c7",
-      "nombreUsuario": "c",
-      "apellidoUsuario": "b",
-      "correoUsuario": "a",
+      "nombreUsuario": "Molly",
+      "apellidoUsuario": "CA",
+      "correoUsuario": "moli@gmail.com",
       "contraseñaUsuario": "d",
       "provinciaUsuario": "",
       "cantonUsuario": "",
       "distritoUsuario": "",
       "tipoUsuario": "usuario",
-      "claveUsuario": "123",
+      "claveUsuario": "1234",
       "fotoPerfil": "https://res.cloudinary.com/dfcwqzjks/image/upload/v1759340856/oszin88nwnqtirljq1uu.jpg"
+    },
+    {
+      "id": "c149",
+      "nombreUsuario": "Molishka",
+      "apellidoUsuario": "CA",
+      "correoUsuario": "Moli@hotmail.com",
+      "contraseñaUsuario": "1234",
+      "tipoUsuario": "usuario"
+    },
+    {
+      "id": "c50b",
+      "nombreUsuario": "Juanito",
+      "apellidoUsuario": "Perez",
+      "correoUsuario": "Juan@mail.com",
+      "contraseñaUsuario": "234",
+      "tipoUsuario": "usuario"
+    },
+    {
+      "id": "6695",
+      "nombreUsuario": "jin",
+      "apellidoUsuario": "yang",
+      "correoUsuario": "yija@si.com",
+      "contraseñaUsuario": "123",
+      "tipoUsuario": "usuario"
+    },
+    {
+      "id": "56c3",
+      "nombreUsuario": "Juanita",
+      "apellidoUsuario": "Mora",
+      "correoUsuario": "Mora@no.com",
+      "contraseñaUsuario": "1234",
+      "tipoUsuario": "usuario",
+      "fotoPerfil": "https://res.cloudinary.com/dfcwqzjks/image/upload/v1759375990/jcy4wbv6onky30wmmg6g.jpg"
+    },
+    {
+      "id": "ba14",
+      "nombreUsuario": "ok",
+      "apellidoUsuario": "oki",
+      "correoUsuario": "doki@si.com",
+      "contraseñaUsuario": "123",
+      "tipoUsuario": "usuario"
+    },
+    {
+      "id": "27ba",
+      "nombreUsuario": "a",
+      "apellidoUsuario": "d",
+      "correoUsuario": "k",
+      "contraseñaUsuario": "l",
+      "tipoUsuario": "usuario"
+    },
+    {
+      "id": "b7e3",
+      "nombreUsuario": "b",
+      "apellidoUsuario": "b",
+      "correoUsuario": "b",
+      "contraseñaUsuario": "b",
+      "tipoUsuario": "usuario"
+    },
+    {
+      "id": "e7e8",
+      "nombreUsuario": "no",
+      "apellidoUsuario": "no",
+      "correoUsuario": "no",
+      "contraseñaUsuario": "no",
+      "tipoUsuario": "usuario"
+    },
+    {
+      "id": "d49a",
+      "nombreUsuario": "a",
+      "apellidoUsuario": "a",
+      "correoUsuario": "a",
+      "contraseñaUsuario": "a",
+      "tipoUsuario": "usuario"
+    },
+    {
+      "id": "910f",
+      "nombreUsuario": "bu",
+      "apellidoUsuario": "bu",
+      "correoUsuario": "bu",
+      "contraseñaUsuario": "bu",
+      "tipoUsuario": "usuario"
+    },
+    {
+      "id": "e2da",
+      "nombreUsuario": "gdgsdgs",
+      "apellidoUsuario": "fsfgs",
+      "correoUsuario": "gsgs",
+      "contraseñaUsuario": "sgs",
+      "provincia": "San José",
+      "canton": "Turrubares",
+      "distrito": "San Pedro",
+      "tipoUsuario": "usuario"
     }
   ],
   "libros": [
@@ -39,14 +131,50 @@
       "idUsuario": "15c7"
     },
     {
-      "id": "ed46",
-      "img": "https://res.cloudinary.com/dfcwqzjks/image/upload/v1759339217/cwnchnx0unloz5anywj9.jpg",
-      "tituloLibro": "Sherlock Holmes.",
-      "descripcionCorta": "Maestro del razonamiento deductivo, capaz de resolver los crímenes más difíciles.",
-      "descripcionLarga": "Maestro del razonamiento deductivo, capaz de resolver los crímenes más difíciles al descubrir pistas oscuras que otros pasan por alto, el detective aficionado Sherlock Holmes fue el héroe de 60 relatos escritos por Sir Arthur Conan Doyle entre 1887 y 1927. Con la ayuda de su fiel amigo, el doctor Watson, Holmes llevó ante la justicia a innumerables ladrones, estafadores y asesinos. Incluso resucitó después de que Doyle intentara eliminarlo en su vigésimo cuarta aventura, ante las protestas de los lectores.",
-      "genero": "Misterio",
-      "autor": "Sir Conan Doyle",
-      "fechaLanzamiento": "1892-10-14",
+      "id": "f0e0",
+      "img": "https://res.cloudinary.com/dfcwqzjks/image/upload/v1759373192/k5mc9puonoimo82snrmx.jpg",
+      "tituloLibro": "El principito",
+      "descripcionCorta": "El principito es un cuento poético que viene acompañado de ilustraciones hechas con acuarelas por el mismo Saint-Exupéry.[",
+      "descripcionLarga": "El principito es un cuento poético que viene acompañado de ilustraciones hechas con acuarelas por el mismo Saint-Exupéry.En él, un piloto se encuentra perdido en el desierto del Sahara después de que su avión sufriera una avería, pero para su sorpresa, es allí donde conoce a un pequeño príncipe proveniente de otro planeta. La historia tiene una temática filosófica, donde se incluyen críticas sociales dirigidas a la «extrañeza» con la que los adultos ven las cosas. ",
+      "genero": "Novela",
+      "autor": "r Antoine de Saint-Exupéry.",
+      "fechaLanzamiento": "1943-04-06",
+      "nombreUsuario": "c",
+      "idUsuario": "15c7"
+    },
+    {
+      "id": "6bd9",
+      "img": "https://res.cloudinary.com/dfcwqzjks/image/upload/v1759373192/k5mc9puonoimo82snrmx.jpg",
+      "tituloLibro": "El principito",
+      "descripcionCorta": "El principito es un cuento poético que viene acompañado de ilustraciones hechas con acuarelas por el mismo Saint-Exupéry.[",
+      "descripcionLarga": "El principito es un cuento poético que viene acompañado de ilustraciones hechas con acuarelas por el mismo Saint-Exupéry.En él, un piloto se encuentra perdido en el desierto del Sahara después de que su avión sufriera una avería, pero para su sorpresa, es allí donde conoce a un pequeño príncipe proveniente de otro planeta. La historia tiene una temática filosófica, donde se incluyen críticas sociales dirigidas a la «extrañeza» con la que los adultos ven las cosas. ",
+      "genero": "Novela",
+      "autor": "r Antoine de Saint-Exupéry.",
+      "fechaLanzamiento": "1943-04-06",
+      "nombreUsuario": "c",
+      "idUsuario": "15c7"
+    },
+    {
+      "id": "73bc",
+      "img": "https://res.cloudinary.com/dfcwqzjks/image/upload/v1759375733/kpctg4qarm3ubvs4n6aj.jpg",
+      "tituloLibro": "Un libro de sirenas",
+      "descripcionCorta": "Las historias sobre sirenas provienen de casi todos los países costeros: desde Islandia hasta la India, desde América hasta Arabia.",
+      "descripcionLarga": "Las historias sobre sirenas provienen de casi todos los países costeros: desde Islandia hasta la India, desde América hasta Arabia. En estos dieciséis relatos, Ruth Manning-Sanders captura las peculiares personalidades de las sirenas y los tritones, relatando sus maravillosas intrigas y aventuras con la atención al detalle de una narradora magistral.",
+      "genero": "fantasia",
+      "autor": "Ruth Manning-Sanders ,  Robin Jacques",
+      "fechaLanzamiento": "1970-04-01",
+      "nombreUsuario": "c",
+      "idUsuario": "15c7"
+    },
+    {
+      "id": "cc16",
+      "img": "https://res.cloudinary.com/dfcwqzjks/image/upload/v1759375990/jcy4wbv6onky30wmmg6g.jpg",
+      "tituloLibro": "El Servicio Secreto del Té y la Traición",
+      "descripcionCorta": "Conocida como la Agente A, Alice es la agente principal de la Agencia de Anotadores Encubiertos, un grupo secreto de inteligencia gubernamental que, afortunadamente, es mejor espiando que dándose a conocer.",
+      "descripcionLarga": "Conocida como la Agente A, Alice es la agente principal de la Agencia de Anotadores Encubiertos, un grupo secreto de inteligencia gubernamental que, afortunadamente, es mejor espiando que dándose a conocer. Desde lidiar con brujas engañosas hasta aburridas damas de la aristocracia, nada escapa a las capacidades de Alice. Posee una compostura férrea y siempre tiene un plan bajo la manga (junto con una daga y un pañuelo bordado). Por eso, cuando empiezan a circular rumores de un complot de asesinato, la asignan inmediatamente al caso.",
+      "genero": "Romance",
+      "autor": "India Holton",
+      "fechaLanzamiento": "2023-04-20",
       "nombreUsuario": "c",
       "idUsuario": "15c7"
     }

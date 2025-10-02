@@ -6,6 +6,7 @@ import MisionYvision from "../pages/MisionYvision";
 import SubirLibro from "../pages/SubirLibro";
 import PerfilLibro from "../pages/PerfilLibro";
 import PerfilUsuario from "../pages/PerfilUsuario";
+import Admin from "../pages/Admin";
 
 function Routing() {
     return(
@@ -18,6 +19,7 @@ function Routing() {
                 <Route path="/subirLibro" element={<SubirLibro/>}/>
                 <Route path="/perfilLibro" element={<PerfilLibro/>}/>
                 <Route path="/usuario" element={<PerfilUsuario/>}/>
+                <Route path="/admin" element={<Admin/>}/>
             </Routes>
         </Router>
     )

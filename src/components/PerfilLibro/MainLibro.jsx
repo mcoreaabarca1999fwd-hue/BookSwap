@@ -6,12 +6,12 @@ function MainLibro({img,titulo,descripcion,fecha,autor,genero,usuario}) {
             <img className='libroImg' src={img} alt="" width={100} />
 
           <div className='infoLibro'>
-            <h1 className='tituloLibro'>{titulo}</h1>
-            <p className='descripcionLarga'>{descripcion}</p>
-            <p className='fechaLanzamiento'>{fecha}</p>
-            <p className='autor'>{autor}</p>
-            <p className='genero'>{genero}</p>
-            <span>{usuario}</span>
+            <h1 className='tituloLibro'>{titulo}</h1> <br />
+            <p className='descripcionLarga'>{descripcion}</p> <br />
+            <p className='fechaLanzamiento'>{fecha}</p><br />
+            <p className='autor'>{autor}</p><br />
+            <p className='genero'>{genero}</p><br />
+            <span className='nombreUsuarioLi'>{usuario}</span>
           </div>
         </div>
     </div>

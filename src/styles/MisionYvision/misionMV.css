@@ -1,0 +1,13 @@
+.parrafoMV{
+    font-family: 'georgia', serif;
+    font-size: smaller;
+    line-height: 20px;
+    color: #743014;
+}
+
+.mision{
+    color: #743014;
+    text-align: center;
+    font-size: 45px;
+    cursor: pointer;
+}
